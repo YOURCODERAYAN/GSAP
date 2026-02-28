@@ -1,0 +1,74 @@
+body{
+    height:100%;
+    width:100%;
+    background-color: black;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+
+}
+
+#heading{
+
+    color:white;
+
+    margin-bottom:30px;
+}
+
+
+#main-container{
+
+        border:3px solid rgb(255,0,0);
+        height:700px;
+        width:1200px;
+        animation:borderColorChange 5s infinite alternate;
+        border-radius:20px;
+        padding: 20px;
+        
+        
+}
+
+@keyframes borderColorChange {
+    0%   { border-color: red;
+        box-shadow: 0 0 10px red , 0 0 20px red; }   /* Red */
+    25%  { border-color: lime;
+        box-shadow: 0 0 10px lime, 0 0 20px lime; }   /* Green */
+    50%  { border-color: blue;
+        box-shadow: 0 0 10px blue, 0 0 20px blue;}   /* Blue */
+    75%  { border-color:yellow;
+        box-shadow: 0 0 10px yellow , 0 0 20px yellow;} /* Yellow */
+    100% { border-color: magenta;
+        box-shadow: 0 0 10px magenta , 0 0 20px magenta; } /* Magenta */
+}
+
+
+#first{
+
+    background-color: lightcoral;
+    height:200px;
+    width:200px;
+    margin-bottom: 40px;
+    margin-top:10px;
+    margin-left:10px;
+}
+#second{
+
+    background-color: lightcyan;
+    height:200px;
+    width:200px;
+    margin-bottom: 40px;
+    margin-left:10px;
+}
+#third{
+
+    background-color: lightgreen;
+    height:200px;
+    width:200px;
+    margin-left:10px;
+}
+
+
+
