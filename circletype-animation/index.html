@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle Type</title>
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+
+    <style>
+            body{
+
+                height:100vh;
+                margin:0px;
+                background-color: #fff;
+                display:flex;
+                align-items: center;
+                justify-content: center;
+
+
+            }
+
+            #circleanimation{
+
+                    display:flex;
+                    align-items: center;
+                    justify-content: center;
+                    background-color: #11111100;
+                    height:110px;
+                    width:110px;
+                    border-radius: 50%;
+                    backdrop-filter: blur(10px);
+                    
+
+            }
+
+            #circleanimation i{
+
+                    font-size:40px;
+                    color:#111;
+                    position: fixed;
+
+            }
+            
+
+    </style>
+</head>
+<body>
+
+
+        
+                <div id="circleanimation">
+
+                     <span id="circlepath">  Development . Design . Web . Creative . Development . </span> 
+                        <i class="ri-arrow-down-long-line"></i>
+                </div>
+
+    
+            <script src="https://cdn.jsdelivr.net/npm/circletype@2.3.0/dist/circletype.min.js"></script>
+             <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+        <script>
+
+           const circ = new CircleType(document.getElementById('circlepath'));
+           circ.radius(-360);
+
+           gsap.to('#circlepath',{
+
+                   duration:10,
+                    repeat:-1,
+                   rotate:360,
+                   ease:'none'
+            })
+        </script>
+
+        
+</body>
+</html>

@@ -1,0 +1,110 @@
+body{
+    
+    height:100vh;
+     
+}
+
+
+#page1{
+    height:100%;
+    width:100%;
+    background-color: black;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    
+}
+
+
+#page2{
+        height:100%;
+        width:100%;
+        background-color: lightgreen;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        
+
+        
+}
+
+
+
+#page3{
+
+        height:100%;
+        width:100%;
+        background-color: lightskyblue;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        
+}
+
+
+#first{
+
+      color:white;
+      font-size: 80px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin-bottom: 40px;
+      background-color: red;
+      padding:15px;
+      border-radius: 12px;
+      font-weight: 500;
+     
+}
+
+
+#first2{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color:black;
+        font-size: 70px;
+        background-color: yellow;
+        padding:15px;
+        border-radius:12px;
+        font-weight: 500;
+
+}
+
+
+#second{
+
+        color:black;
+        font-size: 70px;
+        background-color: orange;
+        padding:14px;
+        border-radius: 12px;
+        font-weight: 500;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+
+#third{
+
+        font-size: 60px;
+        color:white;
+        background-color: orangered;
+        padding:14px;
+        border-radius: 13px;
+        font-weight: 300;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-bottom:20px;
+
+}
+
+#third2{
+
+        font-size: 60px;
+        color:white;
+        background-color: Orange;
+        padding:14px;
+        border-radius: 13px;
+        font-weight: 300;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}

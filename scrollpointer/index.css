@@ -1,0 +1,74 @@
+body{
+
+        height:100vh;
+}    
+
+#page1{
+
+        height:100%;
+        width:100%;
+        margin:0px;
+        position: relative;
+        background-color:lightblue;
+       
+}
+
+
+#pointer{
+
+        height:200px;
+        width:200px;
+        background-color:#11111127;
+        border-radius: 50%;
+        position:fixed;
+        backdrop-filter: blur(10px);
+        color:#111;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Verdana;
+        font-weight:30px;
+        font-size:40px;
+        z-index: 10;
+
+
+
+}
+
+
+
+.image{
+
+        position: absolute;
+        top:50%;
+        left:50%;
+        transform: translate(-50%,-50%);
+        height:700px;
+        width:700px;
+        border:solid;
+        border-width: 2px;
+        border-color: red;
+        overflow: hidden;
+        
+
+
+}
+
+#newimage{
+       
+        object-fit: cover;
+        height:700px;
+        width:700px;
+        position:relative;
+        
+}
+
+#overlay{
+
+    height:100%;
+    width:100%;
+    background-color: transparent;
+    position: absolute;
+    z-index: 10;
+    
+}
