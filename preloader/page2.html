@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <style>
+        #loader{
+
+                position:fixed;
+                top:0;
+                left:0;
+                height:100vh;
+                width:100%;
+                display:flex;
+                align-items: center;
+                justify-content: center;
+                background-color: lightcoral;
+
+        }
+
+        #stickers{
+                
+            position:relative;
+            height:100%;
+            width:100%;
+
+        }
+
+        #stickers img{
+
+            position:absolute;
+            top:50%;
+            left:50%;
+            height:100px;
+            width:100px;
+            transform: translate(-50%,-50%);
+            opacity:0;
+
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+    <div id="loader">
+
+        <div id="stickers">
+            <img src="1stimage.svg">
+            <img src="2ndimage.svg">
+            <img src="3rdimage.svg">
+            <img src="4thimage.svg">
+            <img src="5thimage.svg">
+            <img src="6thimage.svg">
+        </div>
+
+    </div>
+
+
+        
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+
+              const arr = document.querySelectorAll('#stickers img');
+
+            let tl = gsap.timeline();
+
+            arr.forEach((item)=>{
+
+                tl.fromTo(item,
+
+                {opacity:0 , scale:0},
+                {opacity:1 , scale:1 , duration:0.2}
+                )
+
+
+                .to(item,{
+
+                    opacity:0,
+                    duration:0.1
+                })
+            })
+
+        tl.to('#loader' ,{
+            y:'-100%',
+            duration:1,
+        })
+
+        
+
+
+    </script>
+</body>
+</html>

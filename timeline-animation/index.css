@@ -1,0 +1,75 @@
+body{
+
+        height:100vh;
+       background: url(pexels-catalin-buescu-339535060-17151887.jpg) no-repeat center center/cover;
+        margin-top:0px;
+        overflow-x: hidden;
+
+        
+}
+
+#page1{
+        position:relative;
+        height:100%;
+        width:100%;
+
+
+}
+#nav{
+        display:flex;
+        align-items: center;
+        justify-content: space-between;
+}
+
+#nav i{
+        font-size:30px;
+        color:white;
+        cursor:pointer;
+}
+#page1 #new{
+
+        color:#050505;
+        font-family: Verdana;
+        font-weight: 600;
+        font-size: 500;
+        margin:0px;
+        width:200px;
+        color:#fff;
+
+}
+
+
+#menu{       
+        height:100%;
+        width:550px;
+        position:absolute;
+        top:0px;
+        right:0px;
+        background-color:#ffffff48;
+        display:flex;
+        align-items: flex-start;
+        justify-content: left;
+        flex-direction: column;
+        gap:70px;
+        font-size: 50px;
+        padding-top:30px;
+        padding-left:40px;
+        border-bottom-left-radius: 20px;
+        border-top-left-radius: 20px;
+        backdrop-filter: blur(10px);
+        color:#fff;
+        transform: translateX(200%);
+        
+
+        
+}
+
+#menu i{
+
+        height:20px;
+        width:20px;
+        position:absolute;
+        right:10%;
+        top:0%;
+        cursor:pointer;
+}
